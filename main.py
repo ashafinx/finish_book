@@ -31,3 +31,5 @@ if day_count > 1:
 print(f"\nYou have {day_count} {day_or_days} left.\nAlso, there are {page_left} {page_or_pages} you haven't read."
       f"\nIf you want to finish the book before {due_date.strftime('%d/%m/%Y')}, "
       f"you have to read at least {read_per_day} {page_or_pages} per day.")
+
+print("Come on Shaf!")
